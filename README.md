@@ -36,7 +36,7 @@ GitHub Pages hosts the advertising landing page. The full product and its server
 ## Hosting
 
 - Product: https://re-story-eta.vercel.app/ — full Next.js app, including server AI routes.
-- Landing page: https://rchau8502.github.io/Re/ — an advertising page linking to the product, not a writing workspace.
+- Landing page: https://rchau8502.github.io/re-story/ — an advertising page linking to the product, not a writing workspace.
 
 `landing/` contains the advertising page and a screenshot of the actual app with manually entered example text. `npm run build:pages` copies it to `out/`. Replace `docs/` with those files (including `.nojekyll`), commit, and push. GitHub Pages publishes `main` → `/docs`.
 
